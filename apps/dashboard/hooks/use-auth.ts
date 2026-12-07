@@ -124,7 +124,7 @@ export function useAuth() {
     try {
       setLoading(true);
       const { data: res } = await axiosFetch.post<Response>(
-        "/auth/login",
+        "/auth/signup",
         values,
       );
 
